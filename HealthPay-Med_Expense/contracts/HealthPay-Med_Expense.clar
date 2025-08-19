@@ -282,7 +282,6 @@
       (merge member-data {active: false}))
     (print {event: "member-deactivated", member: member, block: current-block-num})
     (ok true)))
-
 ;; Emergency withdraw (owner only)
 (define-public (emergency-withdraw (amount uint))
   (let ((current-block-num (increment-block-counter)))
