@@ -105,7 +105,6 @@
     (ok true)))
 
 ;; Expense Submission Functions
-
 (define-public (submit-expense 
     (amount uint) 
     (description (string-utf8 500)) 
