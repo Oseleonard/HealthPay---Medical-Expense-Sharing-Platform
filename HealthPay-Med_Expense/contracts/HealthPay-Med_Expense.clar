@@ -289,7 +289,6 @@
     (try! (as-contract (stx-transfer? amount tx-sender contract-owner)))
     (print {event: "emergency-withdraw", amount: amount, block: current-block-num})
     (ok true)))
-
 ;; Member withdrawal function (for leaving the platform)
 (define-public (withdraw-balance)
   (let ((member-data (unwrap! (map-get? members tx-sender) err-not-member))
