@@ -172,7 +172,6 @@
     (ok true)))
 
 ;; Expense Processing Functions
-
 (define-public (process-expense (expense-id uint))
   (let ((expense-data (unwrap! (map-get? expenses expense-id) err-expense-not-found))
         (current-block-num (increment-block-counter)))
