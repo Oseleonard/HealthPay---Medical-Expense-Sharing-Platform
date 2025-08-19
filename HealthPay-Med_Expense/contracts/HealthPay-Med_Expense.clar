@@ -311,7 +311,6 @@
     
     (print {event: "member-withdrew", member: tx-sender, amount: balance, block: current-block-num})
     (ok balance)))
-
 ;; Initialize contract
 (begin
   (print {event: "contract-deployed", owner: contract-owner}))
